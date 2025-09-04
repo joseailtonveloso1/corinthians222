@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Corinthians — Timão do Povo</title>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: #0b0b0b;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+header{
+    background: black;
+    padding: 20px;
+}
+header h1{
+    font-size: 48px;
+    margin: 0;
+}
+.tabs{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+.tab-button{
+    padding: 12px 25px;
+    background: #111;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 10px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+.tab-button.active{
+    background: #fff;
+    color: #000;
+    font-weight: bold;
+}
+.tab-button:hover{
+    background: #444;
+}
+section.tab-content{
+    display: none;
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+section.tab-content.active{
+    display: block;
+}
+.card{
+    background: #111;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.card h2{
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+.news-item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.news-thumb img, .avatar img{
+    width: 150px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.avatar img{
+    width: 100px;
+    height: 100px;
+}
+.player{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.player strong{
+    font-size: 20px;
+}
+.player p{
+    margin: 0;
+}
+.gal a{
+    color:#fff;
+    text-decoration:none;
+    font-size:22px;
+    display:block;
+    margin:10px 0;
+    transition: 0.3s;
+}
+.gal a:hover{
+    color:#00aced;
+}
+ul{
+    list-style: none;
+    padding: 0;
+    font-size: 20px;
+}
+ul li{
+    margin-bottom: 10px;
+}
+input[type="text"]{
+    padding:10px;
+    width:80%;
+    max-width:400px;
+    margin-bottom:20px;
+    border-radius:8px;
+    border:1px solid #444;
+    text-align:center;
+    background:#0b0b0b;
+    color:#fff;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Sport Club Corinthians Paulista</h1>
+<div class="tabs">
+<button class="tab-button active" data-tab="noticias">Notícias</button>
+<button class="tab-button" data-tab="elenco">Elenco</button>
+<button class="tab-button" data-tab="jogos">Jogos</button>
+<button class="tab-button" data-tab="links">Links</button>
+</div>
+</header>
+
+<main>
+<!-- Notícias -->
+<section id="noticias" class="tab-content active">
+<div class="card">
+<h2>📰 Últimas Notícias</h2>
+<div class="news-item">
+<div class="news-thumb"><img src="c:\\Users\\USER\\Documents\\corinthians_campeao_paulista_2025_taca.png" alt="Vitória"></div>
+<h3>Vitória no clássico</h3>
+<p>Timão garante triunfo — torcida vibra na arena.</p>
+</div>
+<div class="news-item">
+<div class="news-thumb"><img src="c:\\Users\\USER\\Documents\\1489168755-memphis-depay-pelo-corinthians.webp" alt="Depay"></div>
+<h3>Reforço confirmado</h3>
+<p>Contratação internacional segue destaque do Corinthians.</p>
+</div>
+</div>
+</section>
+
+<!-- Elenco -->
+<section id="elenco" class="tab-content">
+<div class="card">
+<h2>👥 Elenco</h2>
+
+<!-- Barra de pesquisa -->
+<input type="text" id="search" placeholder="Buscar jogador...">
+
+<div id="players-list">
+<div class="player">
+<div class="avatar"><img src="c:\\Users\\USER\\Documents\\hugo.jpg" alt="Hugo"></div>
+<strong>Hugo Souza</strong>
+<p>Goleiro — Camisa 01</p>
+</div>
+<div class="player">
+<div class="avatar"><img src="c:\\Users\\USER\\Documents\\depay-gol-corinthians-athletico-pr-e1729212643352.webp" alt="Depay"></div>
+<strong>Memphis Depay</strong>
+<p>Atacante — Camisa 10</p>
+</div>
+<div class="player">
+<div class="avatar"><img src="c:\Users\USER\Documents\-rodrigo-garro-.webp" alt="Garro"></div>
+<strong>Rodrigo Garro</strong>
+<p>Meio campista — Camisa 08</p>
+</div>
+<div class="player">
+<div class="avatar"><img src="c:\Users\USER\Documents\Raniele-.webp" alt="Raniele"></div>
+<strong>Raniele</strong>
+<p>Meio campista — Camisa 14</p>
+</div>
+<div class="player">
+<div class="avatar"><img src="c:\Users\USER\Documents\gui-negao-corinthians.webp" alt="Gui negão"></div>
+<strong>Gui negão</strong>
+<p>Atacante — Camisa 56</p>
+</div>
+<div class="player">
+<div class="avatar"><img src="c:\Users\USER\Documents\matheuzinho.webp" alt="Matheuzinho"></div>
+<strong>Matheuzinho</strong>
+<p>Lateral — Camisa 02</p>
+</div>
+<div class="player">
+<div class="avatar"><img src="c:\\Users\\USER\\Documents\\yuri.jpg" alt="Yuri"></div>
+<strong>Yuri Alberto</strong>
+<p>Atacante — Camisa 9</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Jogos -->
+<section id="jogos" class="tab-content">
+<div class="card">
+<h2>📅 Próximos Jogos</h2>
+<ul>
+<li>10/09/2025: Corinthians x Athletico-PR</li>
+<li>13/09/2025: Fluminense x Corinthians</li>
+<li>21/09/2025: Corinthians x Sport Recife</li>
+</ul>
+</div>
+</section>
+
+<!-- Links -->
+<section id="links" class="tab-content">
+<div class="card">
+<h2>🔗 Redes e Sites Oficiais</h2>
+<div class="gal">
+<a href="https://www.corinthians.com.br/" target="_blank">🌐 Página Oficial</a>
+<a href="https://www.instagram.com/corinthians/" target="_blank">📸 Instagram</a>
+<a href="https://www.facebook.com/corinthians" target="_blank">📘 Facebook</a>
+<a href="https://twitter.com/corinthians" target="_blank">🐦 Twitter</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<script>
+// Alternar abas
+const tabs = document.querySelectorAll('.tab-button');
+const contents = document.querySelectorAll('.tab-content');
+
+tabs.forEach(tab=>{
+  tab.addEventListener('click',()=>{
+    tabs.forEach(t=>t.classList.remove('active'));
+    contents.forEach(c=>c.classList.remove('active'));
+    tab.classList.add('active');
+    document.getElementById(tab.dataset.tab).classList.add('active');
+  });
+});
+
+// Filtrar jogadores
+const searchInput = document.getElementById('search');
+const players = document.querySelectorAll('#players-list .player');
+
+searchInput.addEventListener('keyup', () => {
+  const query = searchInput.value.toLowerCase();
+  players.forEach(player => {
+    const name = player.querySelector('strong').textContent.toLowerCase();
+    if(name.includes(query)){
+      player.style.display = 'flex';
+    } else {
+      player.style.display = 'none';
+    }
+  });
+});
+</script>
+
+</body>
+</html>
